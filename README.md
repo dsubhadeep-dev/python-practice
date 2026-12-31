@@ -37,8 +37,6 @@ On some systems, use `python3` instead of `python`.
 ## Notes
 
 - `file_handling.py` creates `file_handling_demo.txt` in the current working directory.
-- The student-record program appends new records, so previously saved records remain in the file.
-- Do not upload private information or sensitive student data to a public repository.
 
 ## Purpose
 
