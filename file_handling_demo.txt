@@ -1,0 +1,4 @@
+python file handling
+this line was written using write mode. 
+this line was added using append mode. 
+this line was added using r+ mode. 
